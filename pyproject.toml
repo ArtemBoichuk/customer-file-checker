@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "customer-file-checker"
+version = "0.1.0"
+description = "Checks customer documents against a firm's rules and shows the evidence for each finding."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=9"]
+
+# Only src/ is the installable core. api/, app/ and evaluation/ use it from outside.
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
