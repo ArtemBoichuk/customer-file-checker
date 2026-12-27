@@ -221,3 +221,22 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private notes, never committed
+CLAUDE.local.md
+private/
+
+# Secrets: every .env variant except the empty example
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Editor and Windows files
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
